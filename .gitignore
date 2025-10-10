@@ -1,0 +1,4 @@
+frontend/node_modules
+psql_data
+backend/backend/__pycache__/*
+.env.dev
