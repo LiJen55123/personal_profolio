@@ -25,9 +25,9 @@ services:
       - 3000:3000
     command: npm start
   db:
-    image: postgres:18
+    image: postgres:17
     volumes:
-      - ./psql_data:/var/lib/postgresql/data
+      - ./psql_data/:/var/lib/postgresql/data
     env_file:
       - ./.env.dev
     ports: 
